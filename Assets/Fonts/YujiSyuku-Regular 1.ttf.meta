@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: b02652b6d1d4d334f815b71f2ff7b3e7
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Yuji Syuku
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 92d7edc00f9fd8c42b80625d0ee18ffc, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
